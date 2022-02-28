@@ -4,4 +4,4 @@ h2. Concept
 
 h2. Onderzoek
 
-"Wiki onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/research/
+"Wiki onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Wiki-Research
