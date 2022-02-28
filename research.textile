@@ -1,6 +1,3 @@
-Welcome to the Blok-Tech wiki!
-Metadata:
-Naam: Tejo van der Burg
-Opleiding: Communicatie en Multimedia design
-Klas: Tech2 + 211
+h1=. Research
+h2>. Wiki Research
 
