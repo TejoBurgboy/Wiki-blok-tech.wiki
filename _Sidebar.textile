@@ -8,4 +8,4 @@ h2. Wiki
 
 h2. Readme
 
-* "Eeadme onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Readme-onderzoek/
+* "Readme onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Readme-onderzoek/
