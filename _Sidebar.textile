@@ -1,11 +1,11 @@
 h2. Concept
 
- "start":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Featurekiezen/
+* "Start":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Featurekiezen/
 
 h2. Wiki
 
-"Wiki onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Wiki-Research/
+* "Wiki onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Wiki-Research/
 
 h2. Readme
 
-"readme onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Readme-onderzoek/
+* "Eeadme onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Readme-onderzoek/
