@@ -1,8 +1,0 @@
-Ideeën
-• Dating site voor jongere (jongeren) (simpel en eenvoudig – inloggen – matchen en chatten) • Sport club finder (alle leeftijden) (sportief - inloggen als zoeker, inloggen als club, clubinfo en persoonlijke info matches, en chat) • Fitness maatjes ( mensen van alle leeftijden) (Inlogen voor fitness, zoeken naar clubs, locatie, search, chat en match) • Game buddy’s (gamers) (Inloggen – favoriete games kiezen – matching en chatten) • Animal matching (Dieren) (inloggen- dierenmatching-eigenschapen van dieren matchen-foto,s delen – locatie delen)
-
-job stories
-• Wanneer , wil ik , zodat ik. • Wanneer ik een relatie zoek , wil ik een persoon van mijn leeftijd vinden , zodat ik die kan daten. • Wanneer ik ga fitnessen , wil ik iemand om mee te fitnessen , zodat ik gezelschap bij het fitnessen heb. • Wanneer ik een game speel , wil ik een gamebuddy hebben , zodat ik met hem samen kan spelen. • Wanneer ik wil sporten, wil ik een sportclub vinden die bij me past, zodat ik een goede omgeving heb om in te sporten. • Wanneer mijn dier eenzaam is, wil ik mijn huisdier een partner geven, zodat ik een gelukkiger huisdier heb.
-
-Requirements
-• De gebruiker wil een gamebuddy zoeken obv de games waarin hij geintereseerd is. • De gebruiker wil niet dat zijn acount gehackt word. • De gebruiker wil een acount kunnen maken. • De gebruiker wil via de aplicatie met de andere gamers kunnen chatten.
