@@ -1,4 +1,4 @@
-h1=. Research.
+h1=. Wiki onderzoek.
 
 h2. Stap 1
 
