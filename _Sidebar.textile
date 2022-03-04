@@ -1,6 +1,8 @@
 h2. Concept
 
 * "Start":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Featurekiezen/
+* "Concept Omschrijving":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Concept-omschrijving/
+* "Wireframes":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Wireframes/
 
 h2. Wiki
 
