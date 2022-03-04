@@ -4,7 +4,7 @@ h2. Concept
 
 h2. Wiki
 
-* "Wiki onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Wiki-Research/
+* "Wiki onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Wiki-onderzoek/
 
 h2. Readme
 
