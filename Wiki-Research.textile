@@ -7,7 +7,7 @@ In een wiki kan je tekstfiles doen. Ook heeft een wiki een header,footer en side
 De sidebar is voor navigatie om makkelijker door de documenten kan scrollen.
 Daarnaast 
 
-h2.Textile
+h2. Textile
 
 Daarna heb ik gekozen om met textile te werken en heb ik voor "textile":https://textile-lang.com/ geken naar hoe het werkt.
 Een Textile bestand is net als markdown bestand een tekst bestand.
