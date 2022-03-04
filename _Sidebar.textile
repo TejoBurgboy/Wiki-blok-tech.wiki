@@ -18,4 +18,4 @@ h2. Backend
 
 h2. Frontend
 
-* "Frontent onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Frontent-onderzoek/
+* "Frontend onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Frontend-onderzoek/
