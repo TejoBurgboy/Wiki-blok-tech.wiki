@@ -1,8 +1,12 @@
 h1=. Research.
 
-h2. Stap 1
+h2. Over wiki
 
 Ik heb als eerst de "wiki handleiding van github":https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis/ gelezen.
+
+h2.Textile
+
 Daarna heb ik gekozen om met textile te werken en heb ik voor "textile":https://textile-lang.com/ geken naar hoe het werkt.
-Een Textile bestand is net als markdown bestand een tekst bestand. Ik heb voor textile gekozen omdat ik graag met een ander bestand dan markdown wou gebruiken.
+Een Textile bestand is net als markdown bestand een tekst bestand.
+Ik heb voor textile gekozen omdat ik graag met een ander bestand dan markdown wou gebruiken.
 In texttile kan je koppen maken doormiddel van (h2)(.)(naam titel).
