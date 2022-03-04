@@ -11,3 +11,11 @@ h2. Wiki
 h2. Readme
 
 * "Readme onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Readme-onderzoek/
+
+h2. Backend
+
+* "Backend onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Backend-onderzoek/
+
+h2. Frontend
+
+* "Frontent onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Frontent-onderzoek/
