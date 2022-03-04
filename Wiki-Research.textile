@@ -3,6 +3,9 @@ h1=. Research.
 h2. Over wiki
 
 Ik heb als eerst de "wiki handleiding van github":https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis/ gelezen.
+In een wiki kan je tekstfiles doen. Ook heeft een wiki een header,footer en sidebar.
+De sidebar is voor navigatie om makkelijker door de documenten kan scrollen.
+Daarnaast 
 
 h2.Textile
 
