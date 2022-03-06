@@ -1,1 +1,7 @@
 h1. Concept omschrijving
+
+h2. Wat houdt het concept in
+
+Het idee van mijn concept is dat mensen nieuwe vrienden kunnen zoeken op basis van hun game intresses.
+De gebruiker kan bij het registeren spellen kiezen die hij veel speelt en op basis van die spellen wordt je aan andere gematched.
+Dit is handig omdat veel jongeren spellen spelen en hierdoor meer in aanraking komen met jongeren met dezelfde (game)intresses.
