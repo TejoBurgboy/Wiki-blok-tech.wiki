@@ -5,8 +5,9 @@ h2. Concept + Feature
 * "Wireframes":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Wireframes/
 * "Feature":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Feature/
 
-h2. Wiki
+h2. Onderzoek
 
+* "Linting onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Linting/
 * "Wiki onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Wiki-onderzoek/
 
 h2. Readme
