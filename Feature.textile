@@ -2,3 +2,8 @@ h1. Feature
 
 h2. Mijn feature
 
+Ik heb als feature gekozen inloggen en registeren.
+Het lijkt me leuk om te doen omdat ik denk dat ik er later mischien profeit van heb als ik weet hoe ik een inlogscherm moet maken.
+Ik wil dat de gebruiker bij het registeren een game kan uitkiezen en daarna het invullen van e-mail,gebruikersnaam en wachtwoord.
+
+
