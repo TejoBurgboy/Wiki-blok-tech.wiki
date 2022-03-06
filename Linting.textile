@@ -2,3 +2,10 @@ h1. Linting
 
 h2. Wat is linting
 
+Een linter is tool die je code analiseert en daaruit error,s kan vinden.
+Vroeger werden Linters alleen meer gebruikt voor het herkennen van fouten in de code.
+Tegenwoordig worden ze steeds complexer en geven ze je ook statishe analishes en kunnen ze controleren ze ook de code op basis van een stijlgids.
+Er zijn veel verschilende soorten Linters en ik wil in mijn onderzoek gaan kijken naar welke ik ga gebruiken voor mijn project.
+
+h2. Links
+"Wat is een linter?":https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it/
