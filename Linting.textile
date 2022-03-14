@@ -7,5 +7,26 @@ Vroeger werden Linters alleen meer gebruikt voor het herkennen van fouten in de 
 Tegenwoordig worden ze steeds complexer en geven ze je ook statishe analishes en kunnen ze controleren ze ook de code op basis van een stijlgids.
 Er zijn veel verschilende soorten Linters en ik wil in mijn onderzoek gaan kijken naar welke ik ga gebruiken voor mijn project.
 
+h2. Verschilende Linters
+
+h3. jshint
+
+Als eerste linter heb ik ik Jshint gedownload. Hieronder staan de voor en nadelen die ik heb gevonden terwijl ik met jslint werkte.
+
+h4. Voordelen
+
+Als eerste was het makkelijk instaleren en had ik meteen door hoeveel errors er waren.
+Jshint laat zien hoeveel errors er op een pagina zijn dat is wel erg fijn.
+De errors kunnen moeilijk zijn om te vinden (meer hierover bij de nadelen) maar het is fijn dat je aan de slider kan zijn waar de errors ongeveer zijn.
+
+h4. Nadelen
+
+Jshint het is soms moeilijk te zien waar precies de error is het kan naar mijn mening wat beter aangegeven worden.
+Je ziet alleen soms maar een geel stipje want echt een spelt kan zijn in het zoeken van een hooiberg.
+Jshint doet standaard alleen js5, je kan ook Jshint ook js6 laten controleren maar daarvoor moet je een bepaald bestand aanmaken en van daaruit aangeven dat het js6 moet controleren.
+
 h2. Links
+
 "Wat is een linter?":https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it/
+"Instaleer zelf Jshint":https://jshint.com/install/
+"zorg ervoor dat Jshint es6 nakijkt":https://stackoverflow.com/questions/37247474/es6-in-jshint-jshintrc-has-esversion-but-still-getting-warning-using-atom
