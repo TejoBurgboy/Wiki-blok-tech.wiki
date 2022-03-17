@@ -1,6 +1,6 @@
 h2. Concept + Feature
 
-* "Start":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Featurekiezen/
+* "ideeën, jobstories en requirments":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Featurekiezen/
 * "Concept Omschrijving":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Concept-omschrijving/
 * "Wireframes":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Wireframes/
 * "Feature":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Feature/
@@ -9,6 +9,7 @@ h2. Onderzoek
 
 * "Linting onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Linting/
 * "Wiki onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Wiki-onderzoek/
+* "Editer onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Editer-onderzoek/
 
 h2. Readme
 
