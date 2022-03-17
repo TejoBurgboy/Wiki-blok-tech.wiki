@@ -1,3 +1,49 @@
-h1. Editer onderzoek
+h1. Textile vs Markdown
 
-h2. Wat is een editer
+h2. Wat zijn texttile en Markdown
+
+Beide zijn manier die github ondersteund waarmee je text kan schrijven.
+Je markdown en textile gebruiken om je wiki in te schrijven of het maken van een readme.md.
+Ik heb voor het maken van een readme markdown gebruikt en voor mijn wiki heb ik alles geschreven met textile.
+Hieronder ga ik mijn ervaring met textile en markdown delen.
+
+h2. Textile
+
+Textile is naar mijn mening van de makere van de 2.
+De stijling is vrij makkelijk en eenvoudig in verhouding met markdown,
+maar naar mijn mening is het ook minder geavanceerd dan markdown en dat markdown coplexere maar uitgebreide sijling heeft.
+
+h3. Uitleg texttile
+
+Als je een header niveau wil maken start je met (h1. ) voor dat je een zin maakt als je een kleinere header wil verloog de 1 naar een 1,2,3,4,5 of 6.
+Als je tekst ergens wil neerzeten is het (<) voor naar links (>) voor naar rechts en (=) staat voor tekst in het midden.
+Als je schijn drukte tekst wil zet je (__italics__) voor je tekst.
+Als je de tekst dik gedrukte wil hebben (**bold**).
+Als je een bullet point wil maken er er dan * voor.
+Als je een nummer ervoor wil zetten doe er dan # voor.
+Een link maak je aan door ("tekst":link/)
+
+h2. Markdown
+
+Markdown afgekort md is van de 2 degene die ik het vaakst gebruikt heb zien worden.
+Kijk bijvoorbeeld naar de readme.(md).
+Markdown is qua styling en aaleg iets meer veranwant aan html.
+Je kan bijvoorbeeld ook html tags gebruiken zoals <br> voor een enter hierdoor is het ook beter om meer inline te editen waarin texttile meer problemen heeft.
+
+h3. Uitleg Markdown
+
+Net als bij textile zijn er 6 verschilende headers met 1 het groots en 6 het kleinst, in markdown maar je een (#) de hoeveelheid hastags staat gelijk aan het getal naast de h dus des te meer des te kleiner de header.
+Ik markdown zelf kan je helaas niet text-alingen maar je kan wel tekst centreren door (<center></center>) te doen.
+Als je tekst italic wil maken kan dat op 2 manier (_tekst_) en (*tekst*).
+Ook bold zijn er 2 manier voor om die te gebruiken (__tekst__) en (**tekst**).
+Als je een bullet point in de tekst wil zetten zet er dan een -,+ of * voor.
+Als je een geordende lijst wil zet er dan 1., 2. enz voor.
+Als je een link in markdown wil zeten doe dat dan zo ([tekst](link)
+
+h2. Conculsie
+
+Ik vind beide handig op hun eigen manier en zijn handig om te weten.
+Ik denk dat ik persoonlijk toch markdown ga gebruiken in de toekomst.
+Omdat die toch iets fijner voelt qua stijling en qua features beter is.
+Textile is daarin tegen wel simpler maar als je markdown begrijpt heb je daar toch meer aan.
+

@@ -1,17 +1,34 @@
 Ideeën
-• Dating site voor jongere (jongeren) (simpel en eenvoudig – inloggen – matchen en chatten) 
-• Sport club finder (alle leeftijden) (sportief - inloggen als zoeker, inloggen als club, clubinfo en persoonlijke info matches, en chat) 
-• Fitness maatjes ( mensen van alle leeftijden) (Inlogen voor fitness, zoeken naar clubs, locatie, search, chat en match) 
-• Game buddy’s (gamers) (Inloggen – favoriete games kiezen – matching en chatten) • Animal matching (Dieren) (inloggen- dierenmatching-eigenschapen van dieren matchen-foto,s delen – locatie delen)
 
-job stories
-• Wanneer ik een relatie zoek , wil ik een persoon van mijn leeftijd vinden , zodat ik die kan daten. 
-• Wanneer ik ga fitnessen , wil ik iemand om mee te fitnessen , zodat ik gezelschap bij het fitnessen heb. 
-• Wanneer ik een game speel , wil ik een gamebuddy hebben , zodat ik met hem samen kan spelen. 
-• Wanneer ik wil sporten, wil ik een sportclub vinden die bij me past, zodat ik een goede omgeving heb om in te sporten. 
-• Wanneer mijn dier eenzaam is, wil ik mijn huisdier een partner geven, zodat ik een gelukkiger huisdier heb.
+* Dating site voor jongere (jongeren) (simpel en eenvoudig – inloggen – matchen en chatten) 
+* Sport club finder (alle leeftijden) (sportief - inloggen als zoeker, inloggen als club, clubinfo en persoonlijke info matches, en chat) 
+* Fitness maatjes ( mensen van alle leeftijden) (Inlogen voor fitness, zoeken naar clubs, locatie, search, chat en match) 
+* Game buddy’s (gamers) (Inloggen – favoriete games kiezen – matching en chatten) • Animal matching (Dieren) (inloggen- dierenmatching-eigenschapen van dieren matchen-foto,s delen – locatie delen)
 
-Requirements
-• De gebruiker wil een gamebuddy zoeken obv de games waarin hij geintereseerd is. 
-• De gebruiker wil niet dat zijn acount gehackt word. 
-• De gebruiker wil een acount kunnen maken. • De gebruiker wil via de aplicatie met de andere gamers kunnen chatten.
+Job stories (voor concept kiezen)
+# Wanneer ik een relatie zoek , wil ik een persoon van mijn leeftijd vinden , zodat ik die kan daten. 
+# Wanneer ik ga fitnessen , wil ik iemand om mee te fitnessen , zodat ik gezelschap bij het fitnessen heb. 
+# Wanneer ik een game speel , wil ik een gamebuddy hebben , zodat ik met hem samen kan spelen. 
+# Wanneer ik wil sporten, wil ik een sportclub vinden die bij me past, zodat ik een goede omgeving heb om in te sporten. 
+# Wanneer mijn dier eenzaam is, wil ik mijn huisdier een partner geven, zodat ik een gelukkiger huisdier heb.
+
+Ik heb voor het 3de onderdeel gekozen omdat ik persoonlijk die het eerste ga gebruiken.
+Daarnaast denk ik ook dat jongeren hierdoor nieuwe vrienden/kennisen kunnen vinden op basis van hun intresses.
+Ik ga het concept gamebuddy,s noemen aangezien dat een simpele naam die concept makkelijk uitlegt.
+
+Job stories (feature)
+
+# Wanneer ik op gamebuddy ga, wil ik een eerst acount hebben, zodat mijn info bewaart blijft.
+# Wanneer ik op gamebuddy ga, wil ik kunnen chatten, zodat ik mensen beter kan leren kennen.
+# Wanneer ik op gamebuddy ga, wil ik dat ik gekoppeld wordt op basis van mijn favorite game, zodat ik nieuwe vrienden kan maken.
+# Wanneer ik op gamebuddy ga, wil ik dat ik mijn gegevens kan aanpassen, zodat ik niet een nieuw acount hoef aan te maken.
+# Wanneer ik op gamebuddy ga, wil ik kunnen swiben of klikken, omdat makkelijk naar de macthes te kijken.
+
+Ik ga voor de bovenste optie het inloggen/registeren.
+Ik vind het belangerijkste dat de gebruiker een acount zou moeten hebben zodat zijn info van favoriete game en chat berichten voor hem bewaard kunnen zijn.
+
+User Requirements
+* De gebruiker moet een acount kunnen aanmaken.
+* De gebruiker moet op zijn acount kunnen inloggen.
+* De gebruiker zijn wachtwoord mag niet te achterhalen zijn.
+* De gebruiker moet zijn favoriete game kunnen opgeven.

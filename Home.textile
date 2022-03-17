@@ -1,4 +1,18 @@
-Welcome to the Blok-Tech wiki!
+h1. Welcome to the Blok-Tech wiki!
+
+h2. Welkom
+
+Hallo en welkom op de wiki van Tejo van der Burg. 
+In deze wiki valt mijn documentatie te zien voor blok-tech.
+Blok-tech is een keuze blok van het 2de jaar van communicatie en multimedia design.
+Dit is een opleiding waarin de student leert op te designen voor het web.
+
+Ik heb voor blok-tech een feature gemaakt voor een matching aplicatie.
+ik dit geval heb ik gekozen voor inloggen en registeren.
+Dit heb ik gedaan omdat inloggen het me leuk leek om het te leren.
+Inloggen is namelijk iets wat iedere site heeft en daarom ook handig is om te leren hoe het in zen werking gaat.
+
+
 Metadata:
 Naam: Tejo van der Burg
 Opleiding: Communicatie en Multimedia design

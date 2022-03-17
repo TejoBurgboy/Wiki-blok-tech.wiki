@@ -1,2 +1,50 @@
 H1. Readme onderzoek
 
+h2. Wat is een readme?
+
+Een letterlijke vertaling van readme is leesmij.
+Een readme zelf is een software bestand dat vaak wordt afgeleverd bij computerbestanden en bevaten algemen en inhoudelijke info.
+Het bestand dient gelezen te worden voordat de gebruiker voordat hij of zei tewerk gaat met de software.
+Vandaar ook de opdringere naam van readme.
+
+h2. Wat moet in een readme
+Het is ook belangerijke wat je in een readme zet.
+Hieronder staan dingen die in je in een readme vaak tegenkomt.
+
+h3. License
+
+een license is erg belangerijk om bij de github te gebruiken.
+Het is handig om in je readme de license te zetten.
+
+h3. Atheur
+
+Het is handig om iets te zetten over de programeur van de applicatie en iets van achtergrond over de aplicatie zelf.
+Dan weet de gebruiker waarmee hij/zij te maken heeft.
+
+h3. Instalie/configuratie handleiding
+
+Dit is handig om de gebruiker te laten zien hoe de aplicatie geinstaleert moet worden en hoe de gebruiker hem aankrijgt.
+Er kan hier makkelijk veel verwarring over onstaan dus als de gebruiker vastloopt kan hij hier altijd op terugvallen.
+Ook is het handig om te laten zien welke programma,s erbij geinstaleerd moeten worden.
+
+
+h3. Gebruikshandleiding
+
+Een handleiding legt uit hoe de aplicatie werkt en hoe hij gebruikt dient te worden.
+Hierin leg je stap voor stap uit hoe de gebruiker het product moet gebruiken.
+
+h3. Manifest
+
+Hierin staat alle bestanden die meegeleverd worden met het product.
+
+h3. bugs
+
+Hierin zet je alle bugs die opdit moment met het product zijn.
+Hier kan de gebruiker zien of het normaal is of hij error klopt of niet en kunnen ze kijken of de developer al iets van af weet.
+
+h3. Changelog
+
+Hierin laat je de wijzigingen van die gemaakt zijn bij een wijziging.
+Bijvoorbeeld je maakt een 2de versie laat je daarin zien wat je daarin verandert/verbetert heb.
+Wat zijn de nieuwe features die zijn toegevoegt wat is verandert zijn er dingen verwijdert zijn en bugs gefixt.
+Dat moet allemaal in een changelog.
