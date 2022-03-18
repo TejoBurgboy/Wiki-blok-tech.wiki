@@ -7,8 +7,8 @@ h2. Concept + Feature
 
 h2. Onderzoek
 
+* "Linting onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Linting/
 * "Terminal onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Terminal/
-* "Wiki onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Wiki-onderzoek/
 * "Editer onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Editer-onderzoek/
 
 h2. Readme
