@@ -1,0 +1,91 @@
+h1. Terminal.
+
+h2. Wat is de terminal.
+
+Ik heb als eerst de "wiki handleiding van github":https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis/ gelezen.
+In een wiki kan je tekstfiles doen. Ook heeft een wiki een header,footer en sidebar.
+De sidebar is voor navigatie om makkelijker door de documenten kan scrollen.
+Daarnaast kan je ook een hoofdpagina instellen.
+
+h2. Hoe krijg je toegang tot de terminal.
+
+Hoe je toegang krijgt tot de terminal is anders per software systeem. 
+Als je een mac heb is linux al geïnstalleerd en hoef je alleen maar bash te open.
+Als je windows je operating system is staat er automatish geen linux op dus moet je dat instaleren.
+Dat kan doormiddel van het programma ubuntu als je dar gedaan heb kan je bash openen.
+
+h2. Terminal cheatsheet
+
+Hieronder staan een paar terminal commandos met de uitleg ervan.
+
+h3. ls(list)
+
+Een lijst van alles van in de huidige map staat.
+
+h3. mv(move)
+
+Om een bestand van de een naar de andere map verplaatsen doe je dat zo: mv (file) (map/file).
+Om een bestand van naam te veranderen doe je dat zo: mv (file) (nieuwe naam file)
+
+h3. touch (create)
+
+Als je een nieuwe file in de map wil maken doe je: touch (naamfile)
+
+h3. mkdir(make directony(nieuwe map))
+
+Als je: mkdir (naam map) in de terminal doet maak je een nieuwe map aan.
+
+h3. Cd(change directony)
+
+Om naar een bepaald bestand in de map te gaan: cd (naam bestand).
+Om terug te gaan naar de vorige map: cd..
+
+h3. rm (remove)
+
+als je een bestand wil verwijderd doe dan: rm (naam bestand)
+als je een map wil verwijderen doe dan: rm -d
+
+
+
+
+h2. Git en Npm
+
+Git en npm kan je instaleren bij het gebruik van code.
+Doormiddel van git kan je connecten met je github en files naar de repo pushen.
+Terwijl npm dingen kan laten instaleren die helpen met je code.
+
+h2. Git cheatsheet
+
+Hieronder een cheatsheet met git commands.
+
+h3. git status
+
+Als je de huidige status van je git file wil vergelijken met je github reprository doe dan git status.
+
+h3. git add
+
+Als je een file wil toevoegen aan je repo doe dan: git add (naam file of /naam map).
+
+h3. git rm (remove)
+
+Als je een bestand wil verwijderen uit je git map doe dan: git rm (naam file)
+Als je een map wil verwijderen doe dan: git rm -r /(mapnaam)
+
+h3. git commit
+
+Als je alle wijzingen heb opgeslagen doe dan een git commit.
+Een git commit zet de bestanden slaat al je bestand local op en maakt ze klaar om gepusht te worden.
+Om te commiten zet dan deze commando in de terminal: Git commit -m (naam repository)
+
+h3. git push
+
+Als je wil pushen naar je github doe dan: git push.
+Hierna moet je gebruikersnaam en wachtwoord van github invullen.
+
+h3. git pull
+
+Git pull doet het tegenovergestelde van git push.
+Waarin het bestand van github naar je pc stuurt ipv van pc naar github.
+
+
+
