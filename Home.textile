@@ -8,7 +8,7 @@ Blok-tech is een keuze blok van het 2de jaar van communicatie en multimedia desi
 Dit is een opleiding waarin de student leert op te designen voor het web.
 
 Ik heb voor blok-tech een feature gemaakt voor een matching aplicatie.
-ik dit geval heb ik gekozen voor inloggen en registeren.
+Ik dit geval heb ik gekozen voor inloggen en registeren.
 Dit heb ik gedaan omdat inloggen het me leuk leek om het te leren.
 Inloggen is namelijk iets wat iedere site heeft en daarom ook handig is om te leren hoe het in zen werking gaat.
 
