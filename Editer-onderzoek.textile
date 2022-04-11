@@ -21,7 +21,16 @@ Als je schijn drukte tekst wil zet je (__italics__) voor je tekst.
 Als je de tekst dik gedrukte wil hebben (**bold**).
 Als je een bullet point wil maken er er dan * voor.
 Als je een nummer ervoor wil zetten doe er dan # voor.
-Een link maak je aan door ("tekst":link/)
+Een link maak je aan door <pre><code>("tekst":link/)</code></pre>
+
+h3. Voordelen Textile
+
+* Makkelijk te gebruiken.
+* Eenvoudige maar simpele styling.
+
+h3. Nadelen Textile
+
+* Styling kan niet al te ingewikkeld worden.
 
 h2. Markdown
 
@@ -39,6 +48,16 @@ Ook bold zijn er 2 manier voor om die te gebruiken (__tekst__) en (**tekst**).
 Als je een bullet point in de tekst wil zetten zet er dan een -,+ of * voor.
 Als je een geordende lijst wil zet er dan 1., 2. enz voor.
 Als je een link in markdown wil zeten doe dat dan zo ([tekst](link)
+
+h3. Voordelen Markdown
+
+* Geavanceerde styling.
+* Wordt door de meeste mensen gebruikt worden.
+* Het is is preciezer in styling.
+
+h3. Nadelen Markdown
+
+* Kan moeilijk te leren zijn in eht begin.
 
 h2. Conculsie
 
