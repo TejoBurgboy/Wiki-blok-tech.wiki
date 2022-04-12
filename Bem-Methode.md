@@ -24,6 +24,8 @@ Een voorbeeld hiervan is een form.
         </fieldset>
     </form>
 ```
+Je ziet hier dat de standaard is login--forum maar het wordt per lagere stap steeds specifieker.
+Bijvoorbeeld de input velden worden login--forum-input. Hiermee kan je de input van het login forum makkelijker vinden.
 
 ## Bronnen
 * [De officiële site van Bem](https://www.youtube.com/watch?v=IXVmc4WITckg)
