@@ -50,3 +50,4 @@ h2. Links
 "Wat is een linter?":https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it/
 "Instaleer zelf Jshint":https://jshint.com/install/
 "zorg ervoor dat Jshint es6 nakijkt":https://stackoverflow.com/questions/37247474/es6-in-jshint-jshintrc-has-esversion-but-still-getting-warning-using-atom
+"site van Eslint":https://eslint.org/
