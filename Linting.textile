@@ -7,7 +7,7 @@ Vroeger werden Linters alleen meer gebruikt voor het herkennen van fouten in de 
 Tegenwoordig worden ze steeds complexer en geven ze je ook statishe analishes en kunnen ze controleren ze ook de code op basis van een stijlgids.
 Er zijn veel verschilende soorten Linters en ik wil in mijn onderzoek gaan kijken naar welke ik ga gebruiken voor mijn project.
 
-h2. Verschilende Linters
+h2. Verschillende Linters
 
 h3. jshint
 
