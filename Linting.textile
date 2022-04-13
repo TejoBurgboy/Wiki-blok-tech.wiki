@@ -30,11 +30,13 @@ h3. eslint
 De tweede linter die ik gebruikte is eslint. Ik heb deze groot en deels gebruikt voor het team gedeelte. Hieronder staan de voor en nadelen naar mijn mening van het gebruik van eslint.
 
 h4. Voordelen
+
 Ook hier zijn de errors makkelijk te vinden.
 Ook kan je eslint zelf custumizen van waar naar hij gaat kijken.
 Helpt je ook met het verbeteren van de code
 
 h4. Nadelen
+
 Op eerste gebruik kan het soms best lastig zijn om te weten hoe het werkt.
 
 h2. Conclusie
