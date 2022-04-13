@@ -10,6 +10,7 @@ h2. Onderzoek
 * "Linting onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Linting/
 * "Terminal onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Terminal/
 * "Editer onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Editer-onderzoek/
+* "Git Version control":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Version-Control/
 
 h2. Readme
 
