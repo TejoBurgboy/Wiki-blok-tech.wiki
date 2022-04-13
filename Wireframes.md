@@ -1,3 +1,3 @@
 # Wirframes
 ## Wireframe Registeer pagina
-![Wireframe registratie](https://ibb.co/dDcN2Kt)
+![Wireframe registratie](https://i.ibb.co/RcSX0HN/wireframe-tech-blok.png)
