@@ -25,6 +25,13 @@ Jshint het is soms moeilijk te zien waar precies de error is het kan naar mijn m
 Je ziet alleen soms maar een geel stipje want echt een spelt kan zijn in het zoeken van een hooiberg.
 Jshint doet standaard alleen js5, je kan ook Jshint ook js6 laten controleren maar daarvoor moet je een bepaald bestand aanmaken en van daaruit aangeven dat het js6 moet controleren.
 
+h3. eslint
+
+De tweede linter die ik gebruikte is eslint. Ik heb deze groot en deels gebruikt voor het team gedeelte. Hieronder staan de voor en nadelen naar mijn mening van het gebruik van eslint.
+
+h4. Voordelen
+Ook hier zijn de errors makkelijk te vinden 
+
 h2. Links
 
 "Wat is een linter?":https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it/
