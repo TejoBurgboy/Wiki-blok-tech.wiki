@@ -15,11 +15,8 @@ h2. Readme
 
 * "Readme onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Readme-onderzoek/
 
-h2. Backend
+h2. Frontend
 
 * "Progresive Enhanchement":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Progresive-Enhanchement/
 * "Bem Methode":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Bem-Methode/
 
-h2. Frontend
-
-* "Frontend onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Frontend-onderzoek/
