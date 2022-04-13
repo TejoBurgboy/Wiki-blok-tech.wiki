@@ -37,6 +37,12 @@ Helpt je ook met het verbeteren van de code
 h4. Nadelen
 Op eerste gebruik kan het soms best lastig zijn om te weten hoe het werkt.
 
+h2. Conclusie
+
+Lshint en Eslint zijn 2 linters die beide handig zijn in hun gebruiken zijn in hun eigen weg.
+Ik denk dat Eslint veel handig is in grote projecten in verhouding met jshint omdat die eslint meer te bieden heeft.
+Terwijl als je een klein project heb is jshint weer handiger aangezien die toch wat makkelijker aan de praat te krijgen is.
+
 h2. Links
 
 "Wat is een linter?":https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it/
