@@ -15,3 +15,4 @@ Mijn feature is inloggen en registeren voor een matching site om een nieuwe vrie
 
 ## Bronnen
 * [Uitleg over Progresive enhanchment](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
+* [Meer uitleg over Progresive Enhancement](https://web.dev/progressively-enhance-your-pwa/)
