@@ -26,7 +26,7 @@ border: none;
 
 }
 ```
-Daarnaast voor de rest van de css gebruik ik persoon niet the nth of type ipv daarvan gebruik ik het > teken voor het lokaliseren van een specifiek element
+Daarnaast voor de rest van de css gebruik ik persoon niet the nth of type i.p.v. daarvan gebruik ik het > teken voor het lokaliseren van een specifiek element
 ```
 nav>ul {
 	margin: 1em;
@@ -47,3 +47,15 @@ nav>ul>li>a {
 ```
 
 ## Javascript
+Voor javascript gebruikte ik voor dit blok es6. Dit betekent dat ik gebruik heb gemaakt van const en let in plaats van var. Daarnaast maak ik ook gebruik van error functions.
+```
+const gamekiezer = document.querySelector("#gamechoose");
+const buttonInput = document.querySelector("button");
+const games = ["Mario","Pokemon","Gta","Fifa","World of war craft", "Zelda", "Kirby","Super Smash", "Heardstone", "League of Legends", "mario", "pokemon","LOL", "WOWC", "minecraft", "Civ", "FM", "Football manager"];
+
+let inputform = () => {
+console.log(gamekiezer);
+let gekozenGame = document.querySelector("input#gamechoose").value;
+console.log(gekozenGame);
+```
+
