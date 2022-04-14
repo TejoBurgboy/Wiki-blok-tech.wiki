@@ -1,4 +1,4 @@
-# progresive enhancement
+# Progresive enhancement
 
 ## Wat is een progresive enhancement
 Progresive is een onderdeel van website verbeteren wat al goed werkt. 
