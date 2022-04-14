@@ -12,6 +12,7 @@ h2. Onderzoek
 * "Editer onderzoek":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Editer-onderzoek/
 * "Git Version control":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Version-Control/
 * "Code editors":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Code-editors/
+* "Code standard":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Code-Standards/
 
 h2. Readme
 
