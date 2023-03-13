@@ -1,4 +1,4 @@
-H1. Readme onderzoek
+h1. Readme onderzoek
 
 h2. Wat is een readme?
 
@@ -8,6 +8,7 @@ Het bestand dient gelezen te worden voordat de gebruiker voordat hij of zei tewe
 Vandaar ook de opdringere naam van readme.
 
 h2. Wat moet in een readme
+
 Het is ook belangerijke wat je in een readme zet.
 Hieronder staan dingen die in je in een readme vaak tegenkomt.
 

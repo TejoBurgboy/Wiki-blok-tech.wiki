@@ -1,6 +1,6 @@
 h1. Textile vs Markdown
 
-h2. Wat zijn texttile en Markdown
+h2. Wat zijn Texttile en Markdown
 
 Beide zijn manier die github ondersteund waarmee je text kan schrijven.
 Je markdown en textile gebruiken om je wiki in te schrijven of het maken van een readme.md.
@@ -62,7 +62,7 @@ h3. Nadelen Markdown
 h2. Conculsie
 
 Ik vind beide handig op hun eigen manier en zijn handig om te weten.
-Ik denk dat ik persoonlijk toch markdown ga gebruiken in de toekomst.
+Ik denk dat ik persoonlijk toch Markdown ga gebruiken in de toekomst.
 Omdat die toch iets fijner voelt qua stijling en qua features beter is.
-Textile is daarin tegen wel simpler maar als je markdown begrijpt heb je daar toch meer aan.
+Textile is daarin tegen wel simpeler maar als je Markdown begrijpt heb je daar toch meer aan.
 
