@@ -70,5 +70,5 @@ const bestfunction = () =>{
     }
 ```
 
-##Bronnen
+## Bronnen
 * [Es5 vs Es6](https://www.geeksforgeeks.org/difference-between-es5-and-es6/)
