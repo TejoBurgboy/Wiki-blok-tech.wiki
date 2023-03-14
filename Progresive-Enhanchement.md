@@ -14,7 +14,7 @@ Mijn feature is inloggen en registeren voor een matching site om een nieuwe vrie
 * Registeren in stappen i.p.v. alles in 1 keer.
 
 ## Game recognition
-Zo voor dit wil ik dat als de gebruiker registeert dat hij of zijn favoriete game kan kiezen. Dit doet de gebruiker door een game intevullen in een tekstfield. Mijn idee voor progressive enchement is dat doormiddel van een api de aplicatie een game zou kunnen verifieren of die game bestaat. Dit zodat het makkelijker is om mensen met elkaar te matchen. Hiervoor gebruik ik de [Rawg game api](https://rapidapi.com/category/Gaming).
+Zo voor dit wil ik dat als de gebruiker registeert dat hij of zijn favoriete game kan kiezen. Dit doet de gebruiker door een game intevullen in een tekstfield. Mijn idee voor progressive enchement is dat doormiddel van een api de aplicatie een game zou kunnen verifieren of die game bestaat. Dit zodat het makkelijker is om mensen met elkaar te matchen. Hiervoor gebruik ik de [Rawg game api](https://rapidapi.com/category/Gaming). Het idee is dat de gebruiker dan de game invult en dan wordt gecheckt bij de api of die game daartussen zit.
 
 ## Bronnen
 * [Uitleg over Progresive enhanchment](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
