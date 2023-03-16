@@ -11,7 +11,7 @@ Es5
 Uitgebracht in 2009
 </li>
 <li>
-Datatypes zijn string, boolen, number,null en unfefined
+Datatypes zijn string, boolean, number,null en undefined
 </li>
 <li>
 Object manipulatie is trager
