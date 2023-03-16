@@ -35,6 +35,7 @@ Object manipulatie is sneller
 Hogere prestatie dan Es5
 </li>
 </ul>
+
 ## Var, let en const
 In Es5 was ik gewend om met var te werken terwijl in Es6 wordt var gesplitst in const en let. Bij const kan de waarde niet veranderen en blijft die constant terwijl bij let kan een waarde later verandert worden.
 
