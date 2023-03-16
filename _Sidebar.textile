@@ -20,7 +20,7 @@ h2. Readme
 
 h2. Frontend
 
-* "Progresive Enhanchement":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Progresive-Enhanchement/
+* "Progressive Enhanchement":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Progressive-Enhanchement/
 * "Javascript":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Javascript
 * "Bem Methode":https://github.com/TejoBurgboy/Wiki-blok-tech/wiki/Bem-Methode/
 
