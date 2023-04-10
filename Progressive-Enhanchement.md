@@ -23,7 +23,48 @@ Hierbij krijg je een lijst met checkboxes van mogelijke games waarbij dan doormi
 Voor dit onderdeel wil ik dat als de gebruiker registreert dat hij of zijn favoriete game kan kiezen. Dit doet de gebruiker door een game in te vullen in een tekst veld. Mijn idee voor progressive enhancement is dat doormiddel van een api de applicatie een game zou kunnen verifiëren of die game bestaat. Dit doe ik zodat het makkelijker is om mensen met elkaar te matchen. Hiervoor gebruik ik de [Rawg game api](https://rapidapi.com/category/Gaming). Het idee is dat de gebruiker dan de game invult en dan wordt gecheckt bij de api of die game daartussen zit. Dit heb uiteindelijk ook voor deze gekozen.
 
 ## Uitwerking
-Het is idee is dat er een button komt waarmee de gebruiker kan checken of de game die ze invoeren bestaat. De registreer button wordt doormiddel van javascript disabled. Als de gebruiker een game invult gaat doormiddel van javascript gekeken worden in de api of de game ech bestaat. Als dat het geval is wordt de registreer knop geactiveerd en krijgt de gebruiker een melding dat de game bestaat en kan de gebruiker de registratie voltooien. Als dat niet geval is blijft de registratie knop gedeactiveerd en krijgt de gebruiker een error dat de game niet gevonden is.
+Het is idee is dat er een button komt waarmee de gebruiker kan checken of de game die ze invoeren bestaat. De registreer button wordt doormiddel van javascript disabled.
+
+```
+const gamekiezer = document.querySelector("#gamechoose");
+const buttonInput = document.querySelector("button");
+const submitBtn = document.getElementById("submit-btn");
+const gameCheck = document.getElementById("game-check");
+submitBtn.disabled = true;
+submitBtn.classList.add("forum_button_disabeld")
+```
+
+ Als de gebruiker een game invult gaat doormiddel van javascript gekeken worden in de api of de game ech bestaat. Als dat het geval is wordt de registreer knop geactiveerd en krijgt de gebruiker een melding dat de game bestaat en kan de gebruiker de registratie voltooien. Als dat niet geval is blijft de registratie knop gedeactiveerd en krijgt de gebruiker een error dat de game niet gevonden is.
+
+ ```
+ let inputform = () => {
+	let gekozenGame = document.querySelector("input#gamechoose").value;
+	fetch(
+		`https://api.rawg.io/api/games/${gekozenGame
+			//Deze code zorgt ervoor dat een spatie in een streepje wordt vervangen.
+			.replace(/\s+/g, "-")
+			//verandert de tekst in van de gekozen game in lowercase.
+			.toLowerCase()}?key=cdc5e6a426f148f89089bd9f8c25dbe2`
+	)
+		.then((response) => response.json())
+
+		.then((data) => {
+			if (!data.detail) {
+				//Activeert te registreet knop
+				submitBtn.disabled = false;
+				submitBtn.classList.remove("forum_button_disabeld")
+				alert("Dit is een bestaande game");
+			} else {
+				alert("Sorry we hebben deze game niet kunnen vinden probeer opnieuw");
+			}
+		})
+		.catch((err) => console.error(err),);
+};
+```
+Tot slot een addeventlistener zodat als je op de knop drukt de event wordt uigevoerd.
+```
+gameCheck.addEventListener("click", inputform);
+```
 
 ## Bronnen
 * [Uitleg over Progressive enhanchment](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
