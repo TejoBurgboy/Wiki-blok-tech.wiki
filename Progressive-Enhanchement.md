@@ -25,7 +25,7 @@ Voor dit onderdeel wil ik dat als de gebruiker registreert dat hij of zijn favor
 ## Uitwerking
 Het is idee is dat er een button komt waarmee de gebruiker kan checken of de game die ze invoeren bestaat. De registreer button wordt doormiddel van javascript disabled.
 
-```
+```js
 const gamekiezer = document.querySelector("#gamechoose");
 const buttonInput = document.querySelector("button");
 const submitBtn = document.getElementById("submit-btn");
@@ -36,7 +36,7 @@ submitBtn.classList.add("forum_button_disabeld")
 
  Als de gebruiker een game invult gaat doormiddel van javascript gekeken worden in de api of de game ech bestaat. Als dat het geval is wordt de registreer knop geactiveerd en krijgt de gebruiker een melding dat de game bestaat en kan de gebruiker de registratie voltooien. Als dat niet geval is blijft de registratie knop gedeactiveerd en krijgt de gebruiker een error dat de game niet gevonden is.
 
- ```
+ ```js
  let inputform = () => {
 	let gekozenGame = document.querySelector("input#gamechoose").value;
 	fetch(
@@ -62,7 +62,7 @@ submitBtn.classList.add("forum_button_disabeld")
 };
 ```
 Tot slot een addeventlistener zodat als je op de knop drukt de event wordt uigevoerd.
-```
+```js
 gameCheck.addEventListener("click", inputform);
 ```
 
