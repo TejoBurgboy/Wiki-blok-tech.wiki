@@ -33,7 +33,7 @@ const gameCheck = document.getElementById("game-check");
 submitBtn.disabled = true;
 submitBtn.classList.add("forum_button_disabeld")
 ```
-![Registeren met een inactiefe registeer knop](https://i.ibb.co/7XbQk0V/Registeren-java-script-active.png)
+![Registeren met een inactiefe registeer knop](https://i.ibb.co/mFS423K/Registeren-java-script-inactive.png)
 
  Als de gebruiker een game invult gaat doormiddel van javascript gekeken worden in de api of de game ech bestaat. Als dat het geval is wordt de registreer knop geactiveerd en krijgt de gebruiker een melding dat de game bestaat en kan de gebruiker de registratie voltooien. Als dat niet geval is blijft de registratie knop gedeactiveerd en krijgt de gebruiker een error dat de game niet gevonden is.
 
@@ -70,8 +70,7 @@ Tot slot een addeventlistener zodat als je op de knop drukt de event wordt uigev
 gameCheck.addEventListener("click", inputform);
 
 ```
-![Registeer button is geactiveerd](https://i.ibb.co/mFS423K/Registeren-java-script-inactive.png)
-
+![Registeer button is geactiveerd](https://i.ibb.co/7XbQk0V/Registeren-java-script-active.png)
 ## Geen Javascript
 Stel de gebruiker wil geen javascript gebruiken dan wordt de knop van het registeren meteen geactiveerd.
 ![Registeren zonder javascript](https://i.ibb.co/z2Stz1Q/no-javascript-active.png)
