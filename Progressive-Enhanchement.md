@@ -96,7 +96,7 @@ gameCheck.addEventListener("click", inputform);
 Een screenshot van het registreer scherm als de register knop reactiveer is.
 ## Fallback
 De Fallback is dat als de gebruiker geen javascript heeft de gebruiker dan niet kan checken of een game bestaat en dus niet de game hoeft te cheken om te registeren de registreer knop is namelijk meteen al actief als de gebruiker wil registeren.
-![Registeren zonder javascript](https://i.ibb.co/z2Stz1Q/no-javascript-active.png)
+![Registeren zonder javascript](https://i.ibb.co/QjPr3mJ/no-javascript-active.png)
 <br>
 Een screenshot van het registreer scherm als er geen javascript is.
 
