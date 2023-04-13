@@ -36,7 +36,7 @@ Hierbij krijg je een lijst met checkboxes van mogelijke games waarbij dan doormi
 Voor dit onderdeel wil ik dat als de gebruiker registreert dat hij of zijn favoriete game kan kiezen. Dit doet de gebruiker door een game in te vullen in een tekst veld. Mijn idee voor progressive enhancement is dat doormiddel van een api de applicatie een game zou kunnen verifiëren of die game bestaat. Dit doe ik zodat het makkelijker is om mensen met elkaar te matchen. Hiervoor gebruik ik de [Rawg game api](https://rapidapi.com/category/Gaming). Het idee is dat de gebruiker dan de game invult en dan wordt gecheckt bij de api of die game daartussen zit. Dit heb uiteindelijk ook voor deze gekozen.
 
 ## Uitwerking
-Het idee is dat er een button komt waarmee de gebruiker kan checken of de game die ze invoeren bestaat. De registreer button wordt doormiddel van javascript disabled.
+Het idee is dat er een button komt waarmee de gebruiker kan checken of de game die ze invoeren bestaat. De registreer button wordt doormiddel van javascript disabled als de registeer pagina geladen wordt.
 
 ```js
 const gamekiezer = document.querySelector("#gamechoose");
@@ -50,7 +50,7 @@ submitBtn.classList.add("forum_button_disabeld")
 <br>
 Een screenshot van het registreer scherm als de register knop redeactiveert is.
 
- Als de gebruiker een game invult gaat doormiddel van javascript gekeken worden in de api of de game ech bestaat. Als dat het geval is wordt de registreer knop geactiveerd en krijgt de gebruiker een melding dat de game bestaat en kan de gebruiker de registratie voltooien. Als dat niet geval is blijft de registratie knop gedeactiveerd en krijgt de gebruiker een error dat de game niet gevonden is.
+Als de gebruiker een game invult gaat doormiddel van javascript gekeken worden in de rawg api of de game echt bestaat. Dit doet door te kijken of het ingevulde antwoord bij de gekozen game in de database van rawg api zit. Als dat het geval is wordt de registreer knop geactiveerd en krijgt de gebruiker een melding dat de game bestaat en kan de gebruiker de registratie voltooien. Als dat niet geval is blijft de registratie knop gedeactiveerd en krijgt de gebruiker een error dat de game niet gevonden is.
 
  ```js
  let inputform = () => {
@@ -86,7 +86,7 @@ Een screenshot van het bericht dat verschijnt als de game niet herkent wordt.
 <br>
 Een screenshot van het bericht dat verschijnt als de game wel herkent wordt.
 
-Tot slot een addeventlistener zodat als je op de knop drukt de event wordt uitgevoerd.
+Tot slot een addeventlistener zodat als je op de knop drukt de event wordt uitgevoerd. Als de knop waarmee wordt gecheckt of de game activeerd is ingedrukt wordt gaat het proces gestart worden.
 ```js
 gameCheck.addEventListener("click", inputform);
 
