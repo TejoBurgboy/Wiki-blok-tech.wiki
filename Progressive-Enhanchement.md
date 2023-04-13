@@ -65,6 +65,7 @@ Een screenshot van het registreer scherm als de register knop redeactiveert is.
 };
 ```
 ![Game niet herkent](https://i.ibb.co/2Zd1GX7/error-geen-game.png)
+<br>
 Een screenshot van het bericht dat verschijnt als de game niet herkent wordt.
 <br>
 <br>
