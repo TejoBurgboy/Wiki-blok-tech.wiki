@@ -67,7 +67,9 @@ Een screenshot van het registreer scherm als de register knop redeactiveert is.
 ![Game niet herkent](https://i.ibb.co/2Zd1GX7/error-geen-game.png)
 Een screenshot van het bericht dat verschijnt als de game niet herkent wordt.
 <br>
+<br>
 ![Game herkent](https://i.ibb.co/mcX8QY1/error-game.png)
+<br>
 Een screenshot van het bericht dat verschijnt als de game wel herkent wordt.
 
 Tot slot een addeventlistener zodat als je op de knop drukt de event wordt uitgevoerd.
@@ -76,10 +78,12 @@ gameCheck.addEventListener("click", inputform);
 
 ```
 ![Registeer button is geactiveerd](https://i.ibb.co/7XbQk0V/Registeren-java-script-active.png)
+<br>
 Een screenshot van het registreer scherm als de register knop reactiveer is.
 ## Geen Javascript
 Stel de gebruiker wil geen javascript gebruiken dan wordt de knop van het registeren meteen geactiveerd.
-![Registeren zonder javascript](https://i.ibb.co/z2Stz1Q/no-javascript-active.png
+![Registeren zonder javascript](https://i.ibb.co/z2Stz1Q/no-javascript-active.png)
+<br>
 Een screenshot van het registreer scherm als er geen javascript is.
 
 
