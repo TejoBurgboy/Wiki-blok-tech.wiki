@@ -4,7 +4,17 @@
 Progressive enhancement is een onderdeel van website verbeteren wat al goed werkt. 
 Bijvoorbeeld door een visuele aanduiding te geven als iets niet werkt.
 Het is bij progressive enhancement dat de functie zonder progressive enhancement sowieso werkt. Dit is omdat sommige mensen liever hun javascript willen uitzetten op een browser of zij hebben een oudere versie die nieuwe features niet kan supporten.
+Progressive enhancement moet aan de volgende code principes voldoen.
+* De inhoud van een site moet te gebruiken zijn op alle web browsers
+* De basis functies moeten te gebruiken zijn op alle web browsers
+* Spaarzame, semantische opmaak bevat alle inhoud
+* Verbeterde stijling wordt gedaan doormiddel buiten af gelinkte CSS
+* Verbterd gedrag wordt gedaan door niet te herkennen javascript, die van buitenaf gelinkt is.
+* De browser preferenties van een gebruiker worden gerespecteerd.
+
 Progressive enhancement verbetert de gebruikers ervaring. Een voorbeeld van een progressive enhanchement is een roltrap. Als hij geen stroom heeft kan hij ook nog werken als een trap. Als de roltrap stroom heeft, zorgt dat ervoor dat mensen makkelijker naar boven komen.
+
+Een voorbeeld van progressive enhancement kan simpel zijn zoals een bepaald font, het mooier maken van een formulier of een error state eraan toevoegen of het kan een extra functie zijn zoals voice input
 
 ## Ideeën voor Progressive enhancement voor mijn feature.
 Mijn feature is inloggen en registreren voor een matching site om een nieuwe vriend te vinden op basis van je game interesses en ik ben op de volgende ideeën.
@@ -90,4 +100,5 @@ Een screenshot van het registreer scherm als er geen javascript is.
 
 ## Bronnen
 * [Uitleg over Progressive enhanchment](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
-* [Meer uitleg over Progressive Enhancement](https://web.dev/progressively-enhance-your-pwa/)
+* [Meer uitleg over Progressive enhancement](https://web.dev/progressively-enhance-your-pwa/)
+* [Wat is Progressive enhancement](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
