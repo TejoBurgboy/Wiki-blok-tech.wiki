@@ -14,7 +14,10 @@ Progressive enhancement moet aan de volgende code principes voldoen.
 
 Progressive enhancement verbetert de gebruikers ervaring. Een voorbeeld van een progressive enhanchement is een roltrap. Als hij geen stroom heeft kan hij ook nog werken als een trap. Als de roltrap stroom heeft, zorgt dat ervoor dat mensen makkelijker naar boven komen.
 
-Een voorbeeld van progressive enhancement kan simpel zijn zoals een bepaald font, het mooier maken van een formulier of een error state eraan toevoegen of het kan een extra functie zijn zoals voice input
+Een voorbeeld van progressive enhancement kan simpel zijn zoals een bepaald font, het mooier maken van een formulier of een error state eraan toevoegen of het kan een extra functie zijn zoals voice input bij het zoeken op google of iets wil vertalen of google translate of dat een gebruiker datum kan invullen doormiddel van een pop up inplaats van door het in tekst in te vullen.
+
+## Wat is een API
+Een API (Aplication Programming Interface) is een manier om gegevens te verwisselen tussen applicaties. Een voorbeeld is hiervan is bijvoorbeeld het ophalen van het weer van weer site om het huidige weer te laten zien op je app of het ophalen van een tijd of datum voor speciale evenementen die aan een bepaalde tijd of datum gekoppeld zijn. Er zijn 2 soorten api,s Fetch/thirdparty api,s en ingebouwde web api,s de ingebouwde web api,s zijn web api,s die al in het web zijn gecodeerd zijn makkelijk te bereiken voorbeelden hiervan zijn een geolocation api, keyboard api, fullscreen api en dom (document object model). Third party/fetch api,s zijn api,s van andere websites waarvan je doormiddel van commands zoals een fetch informatie van die site naar jou code toe krijgen dit kan bijvoorbeeld informatie van alle pokemons zijn, een nummer van spotify of een lijst met alle games die bestaan.
 
 ## Ideeën voor Progressive enhancement voor mijn feature.
 Mijn feature is inloggen en registreren voor een matching site om een nieuwe vriend te vinden op basis van je game interesses en ik ben op de volgende ideeën.
