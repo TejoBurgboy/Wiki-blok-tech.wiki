@@ -50,6 +50,7 @@ const submitBtn = document.getElementById("submit-btn");
 const gameCheck = document.getElementById("game-check");
 submitBtn.disabled = true;
 submitBtn.classList.add("forum_button_disabeld")
+gameCheck.classList.remove("forum_button_disabeld");
 ```
 ![Registeren met een inactiefe registeer knop](https://i.ibb.co/mFS423K/Registeren-java-script-inactive.png)
 <br>
@@ -97,7 +98,7 @@ gameCheck.addEventListener("click", inputform);
 <br>
 Een screenshot van het registreer scherm als de register knop reactiveer is.
 ## Fallback
-De Fallback is dat als de gebruiker geen werkend javascript heeft. De gebruiker dan niet kan checken of een game bestaat en dus niet de game hoeft te cheken om te kunnen registeren. De registreer knop is dan al meteen actief als de gebruiker wil registeren.
+De Fallback is dat als de gebruiker geen werkend javascript heeft. De gebruiker dan niet kan checken of een game bestaat en dus niet de game hoeft te cheken om te kunnen registeren. De registreer knop is dan al meteen actief als de gebruiker wil registeren. Omdat de gebruiker niet kan checken of de game bestaat wordt de verifieer knop automatisch disabled zodat de gebruiker niet die knop gaat gebruiken en dan ziet dat er niks gebeurd wat verwarring kan veroorzaken. 
 ![Registeren zonder javascript](https://i.ibb.co/QjPr3mJ/no-javascript-active.png)
 <br>
 Een screenshot van het registreer scherm als er geen (werkend) javascript is.
