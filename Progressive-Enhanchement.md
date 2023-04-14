@@ -60,16 +60,13 @@ Als de gebruiker een game invult gaat doormiddel van javascript gekeken worden i
 	let gekozenGame = document.querySelector("input#gamechoose").value;
 	fetch(
 		`https://api.rawg.io/api/games/${gekozenGame
-			//Deze code zorgt ervoor dat een spatie in een streepje wordt vervangen.
 			.replace(/\s+/g, "-")
-			//verandert de tekst in van de gekozen game in lowercase.
-			.toLowerCase()}?key=cdc5e6a426f148f89089bd9f8c25dbe2`
+			.toLowerCase()}?key="hier zet je api key neer"`
 	)
 		.then((response) => response.json())
 
 		.then((data) => {
 			if (!data.detail) {
-				//Activeert te registreet knop
 				submitBtn.disabled = false;
 				submitBtn.classList.remove("forum_button_disabeld")
 				alert("Dit is een bestaande game");
