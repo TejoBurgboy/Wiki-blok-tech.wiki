@@ -29,7 +29,7 @@ Mijn feature is inloggen en registreren voor een matching site om een nieuwe vri
 * Een melding geven of de applicatie de game kent of niet.
 
 ## Registreren doormiddel van voice
-speech to text wordt gebruikt al door vele aplicaties zoals je mobiel, YouTube maar ook Google. Speech to text zorgt ervoor dat spraak wordt omgezet in tekst. Dit zou het inloggen makkelijker kunnen maken omdat spraak natuurlijker is maar speech to text API kunnen vaak dingen fout/niet horen.
+speech to text wordt gebruikt al door vele aplicaties zoals je mobiel, YouTube maar ook Google. Speech to text zorgt ervoor dat spraak wordt omgezet in tekst. Dit zou het inloggen makkelijker kunnen maken omdat spraak natuurlijker is maar speech to text API kunnen vaak dingen fout/niet horen. Een voorbeeld van een speech to text API is de [Assembly api](https://www.assemblyai.com/?utm_source=google&utm_medium=cpc&utm_campaign=speech_to_text_api&utm_term=best%20speech%20to%20text%20api&gclid=CjwKCAjw8-OhBhB5EiwADyoY1TCxfGV4gtg-xQJrc3NQ6L0JEYoay9z3zCra431CAKhugC-PTzGQMhoCmsQQAvD_BwE)
 
 ## Kiezen van Games visueler maken
 Hierbij krijg je een lijst met checkboxes van mogelijke games waarbij dan doormiddel van progressieve enhanchement foto's van de game worden neergezet. Het nadeel hiervan is dat het heel ingewikkeld is om foto's bij een checkboxes te coderen. Daarnaast zou een lange lijst met allemaal games voor een gebruiker is een enorm onhandig zijn want het kost veel tijd om erdoor heen scrollen om de juiste game te vinden. Een text veld neemt minder ruimte in.
