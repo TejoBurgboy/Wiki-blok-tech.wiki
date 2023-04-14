@@ -20,7 +20,7 @@ Een voorbeeld van progressive enhancement kan simpel zijn zoals een bepaald font
 Een API (Aplication Programming Interface) is een manier om gegevens te verwisselen tussen applicaties. Een voorbeeld is hiervan is bijvoorbeeld het ophalen van het weer van weer site om het huidige weer te laten zien op je app of het ophalen van een tijd of datum voor speciale evenementen die aan een bepaalde tijd of datum gekoppeld zijn. Api,s worden voor allemaal dingen gebruikt bijvoorbeeld voor veel IoT producten zoals een slimme lamp die weet wanneer de zon ondergaat maar api,s zijn ook voor op het web te gebruiken. Er zijn 2 soorten web api,s Fetch/thirdparty api,s en ingebouwde web api,s de ingebouwde web api,s zijn web api,s die al in het web zijn gecodeerd zijn makkelijk te bereiken voorbeelden hiervan zijn een geolocation api, keyboard api, fullscreen api en dom (document object model). Third party/fetch api,s zijn api,s van andere websites waarvan je doormiddel van commands zoals een fetch informatie van die site naar jou code toe krijgen dit kan bijvoorbeeld informatie van alle pokemons zijn, een nummer van spotify of een lijst met alle games die bestaan.
 
 ## Ideeën voor Progressive enhancement voor mijn feature.
-Mijn feature is inloggen en registreren voor een matching site om een nieuwe vriend te vinden op basis van je game interesses en ik ben op de volgende ideeën.
+Mijn feature is inloggen en registreren voor een matching site om een nieuwe vriend te vinden op basis van je game interesses en ik ben op de volgende ideeën. Waar ik over na heb gedacht.
 * Registreren doormiddel van voice.
 * Het kiezen van games meer visueel te maken.
 * Een melding geven of de applicatie de game kent of niet.
@@ -33,7 +33,10 @@ Hierbij krijg je een lijst met checkboxes van mogelijke games waarbij dan doormi
 
 
 ## Game recognition
-Voor dit onderdeel wil ik dat als de gebruiker registreert dat hij of zijn favoriete game kan kiezen. Dit doet de gebruiker door een game in te vullen in een tekst veld. Mijn idee voor progressive enhancement is dat doormiddel van een api de applicatie een game zou kunnen verifiëren of die game bestaat. Dit doe ik zodat het makkelijker is om mensen met elkaar te matchen. Hiervoor gebruik ik de [Rawg game api](https://rapidapi.com/category/Gaming). Het idee is dat de gebruiker dan de game invult en dan wordt gecheckt bij de api of die game daartussen zit. Dit heb uiteindelijk ook voor deze gekozen.
+Voor dit onderdeel wil ik dat als de gebruiker registreert dat hij of zijn favoriete game kan kiezen. Dit doet de gebruiker door een game in te vullen in een tekst veld. Mijn idee voor progressive enhancement is dat doormiddel van een api de applicatie een game zou kunnen verifiëren of die game bestaat. Dit doe ik zodat het makkelijker is om mensen met elkaar te matchen. Hiervoor gebruik ik de [Rawg game api](https://rapidapi.com/category/Gaming). Het idee is dat de gebruiker dan de game invult en dan wordt gecheckt waarna wordt gecheckt of de game staat tussen een lijst van allemaal games.
+
+## Gekozen progressieve enhancement
+Ik heb gekozen om voor de Game recoginiction progressive enhancement te gaan omdat die het meeste nut heeft in op mijn site. Omdat de andere 2 niet inaccuraat zijn om gewoon veel ruimte innemen of gewoon niet helemaal goed nog werken. Terwijl deze makkelijk te gebruiken is en juist makkelijk te gebruiken is niet veel ruimte inneemt en iets extra's kan geven aan de site.
 
 ## Uitwerking
 Het idee is dat er een button komt waarmee de gebruiker kan checken of de game die ze invoeren bestaat. De registreer button wordt doormiddel van javascript disabled als de registeer pagina geladen wordt.
@@ -105,3 +108,4 @@ Een screenshot van het registreer scherm als er geen javascript is.
 * [Uitleg over Progressive enhanchment](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
 * [Meer uitleg over Progressive enhancement](https://web.dev/progressively-enhance-your-pwa/)
 * [Wat is Progressive enhancement](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
+* [Uitleg over Api,s](https://developer.mozilla.org/en-US/docs/Glossary/API)
